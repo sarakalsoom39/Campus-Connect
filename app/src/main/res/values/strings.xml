@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Campus Connect</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_departments">Departments</string>
+    <string name="nav_contact">Contact</string>
+    <string name="welcome_title">Welcome to CampusConnect</string>
+    <string name="about_college">A pocket guide for students, parents, and visitors.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
